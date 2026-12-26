@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<JUCERPROJECT id="sRvbfD" name="BBD Chorus 1" projectType="audioplug" useAppConfig="0"
+              addUsingNamespaceToJuceHeader="0" jucerFormatVersion="1" companyName="Haba the Jut"
+              companyWebsite="https://hagenbarz.de" companyEmail="mail@hagenbarz.de"
+              pluginFormats="buildLV2,buildStandalone,buildVST3" pluginVST3Category="Fx|Modulation"
+              headerPath="~/git/JUCE/modules/juce_audio_processors_headless/format_types/VST3_SDK"
+              pluginLV2PluginClass="ModulatorPlugin" pluginManufacturerCode="HbTJ">
+  <MAINGROUP id="BVsIzS" name="BBD Chorus 1">
+    <GROUP id="{B933D4A3-1CBB-63D5-5721-7BC9FF1EE8A1}" name="Source">
+      <FILE id="tOeMT5" name="PluginEditor.cpp" compile="1" resource="0"
+            file="Source/PluginEditor.cpp"/>
+      <FILE id="Bgo4NG" name="PluginEditor.h" compile="0" resource="0" file="Source/PluginEditor.h"/>
+      <FILE id="ahauXt" name="PluginProcessor.cpp" compile="1" resource="0"
+            file="Source/PluginProcessor.cpp"/>
+      <FILE id="lwAsUg" name="PluginProcessor.h" compile="0" resource="0"
+            file="Source/PluginProcessor.h"/>
+    </GROUP>
+    <GROUP id="{2FB7FFAC-3779-1218-FF1F-39D62A1D5099}" name="Module">
+      <FILE id="pmm9Sn" name="BBDChorus1Preamp.h" compile="0" resource="0"
+            file="Source/Module/BBDChorus1Preamp.h"/>
+      <FILE id="Zv057e" name="BBDChorus1Preamp.cpp" compile="1" resource="0"
+            file="Source/Module/BBDChorus1Preamp.cpp"/>
+      <FILE id="BlRTX6" name="BBD_MN3002.h" compile="0" resource="0" file="Source/Module/BBD_MN3002.h"/>
+      <FILE id="bWyggn" name="BBD_MN3002.cpp" compile="1" resource="0" file="Source/Module/BBD_MN3002.cpp"/>
+      <FILE id="RxXjpp" name="BBDChorus1InputFilter.h" compile="0" resource="0"
+            file="Source/Module/BBDChorus1InputFilter.h"/>
+      <FILE id="wM3MPy" name="BBDChorus1InputFilter.cpp" compile="1" resource="0"
+            file="Source/Module/BBDChorus1InputFilter.cpp"/>
+      <FILE id="HTLK2H" name="BBDChorus1OutputFilter.h" compile="0" resource="0"
+            file="Source/Module/BBDChorus1OutputFilter.h"/>
+      <FILE id="eAfOY1" name="BBDChorus1OutputFilter.cpp" compile="1" resource="0"
+            file="Source/Module/BBDChorus1OutputFilter.cpp"/>
+    </GROUP>
+  </MAINGROUP>
+  <MODULES>
+    <MODULE id="juce_audio_basics" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_audio_devices" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_audio_formats" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_audio_plugin_client" showAllCode="1" useLocalCopy="0"
+            useGlobalPath="1"/>
+    <MODULE id="juce_audio_processors" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_audio_processors_headless" showAllCode="1" useLocalCopy="0"
+            useGlobalPath="1"/>
+    <MODULE id="juce_audio_utils" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_core" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_data_structures" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_events" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_graphics" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_gui_basics" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_gui_extra" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+  </MODULES>
+  <JUCEOPTIONS JUCE_USE_CURL="0" JUCE_WEB_BROWSER="0" JUCE_STRICT_REFCOUNTEDPOINTER="1"
+               JUCE_VST3_CAN_REPLACE_VST2="0"/>
+  <EXPORTFORMATS>
+    <LINUX_MAKE targetFolder="Builds/LinuxMakefile">
+      <CONFIGURATIONS>
+        <CONFIGURATION isDebug="0" name="Debug" targetName="BBD Chorus 1" optimisation="3"
+                       linuxArchitecture="-march=native" vst3BinaryLocation="$(HOME)'/.vst3/Haba the Jut'"
+                       recommendedWarnings="GCC" extraLinkerFlags="-flto" linkTimeOptimisation="1"/>
+        <CONFIGURATION isDebug="0" name="Release" targetName="BBD Chorus 1" vst3BinaryLocation="$(HOME)'/.vst3/Haba the Jut'"
+                       recommendedWarnings="GCC" optimisation="3" extraLinkerFlags="-flto"
+                       linkTimeOptimisation="1"/>
+      </CONFIGURATIONS>
+      <MODULEPATHS>
+        <MODULEPATH id="juce_audio_basics" path="../../../git/JUCE/modules"/>
+        <MODULEPATH id="juce_audio_devices" path="../../../git/JUCE/modules"/>
+        <MODULEPATH id="juce_audio_formats" path="../../../git/JUCE/modules"/>
+        <MODULEPATH id="juce_audio_plugin_client" path="../../../git/JUCE/modules"/>
+        <MODULEPATH id="juce_audio_processors" path="../../../git/JUCE/modules"/>
+        <MODULEPATH id="juce_audio_utils" path="../../../git/JUCE/modules"/>
+        <MODULEPATH id="juce_core" path="../../../git/JUCE/modules"/>
+        <MODULEPATH id="juce_data_structures" path="../../../git/JUCE/modules"/>
+        <MODULEPATH id="juce_events" path="../../../git/JUCE/modules"/>
+        <MODULEPATH id="juce_graphics" path="../../../git/JUCE/modules"/>
+        <MODULEPATH id="juce_gui_basics" path="../../../git/JUCE/modules"/>
+        <MODULEPATH id="juce_gui_extra" path="../../../git/JUCE/modules"/>
+        <MODULEPATH id="juce_audio_processors_headless" path="../../../git/JUCE/modules"/>
+      </MODULEPATHS>
+    </LINUX_MAKE>
+  </EXPORTFORMATS>
+</JUCERPROJECT>
