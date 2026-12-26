@@ -1,6 +1,6 @@
 # BBD Chorus 1
 
-![BBD Chorus 1 User Interface](screenshot.png)
+![BBD Chorus 1 User Interface](docs/screenshot.png)
 
 ---
 
